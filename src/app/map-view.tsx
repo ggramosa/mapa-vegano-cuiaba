@@ -74,9 +74,8 @@ export default function MapView({ places, numbers, selected, hovered, visible, o
       <MapContainer center={CENTER} zoom={13} zoomControl scrollWheelZoom attributionControl={false} style={{ height: "100%" }}>
         <AttributionControl prefix='<a href="https://leafletjs.com">Leaflet</a>' />
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-          subdomains="abcd"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
           maxZoom={19}
         />
         {pinned.map((p) => (

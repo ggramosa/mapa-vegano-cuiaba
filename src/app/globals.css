@@ -143,7 +143,7 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--a
 .map-wrap .leaflet-container { height: 100%; width: 100%; background: #f0eee9; font-family: var(--sans); }
 .map-wrap .leaflet-bar { border: 1.5px solid var(--ink); border-radius: 0; box-shadow: none; }
 .map-wrap .leaflet-bar a { border-radius: 0 !important; color: var(--ink); border-bottom-color: var(--ink); }
-.map-wrap .leaflet-tile-pane { filter: grayscale(1) contrast(1.02); }
+.map-wrap .leaflet-tile-pane { filter: grayscale(1) brightness(1.08) contrast(.88); }
 .legend, .delivery-note { position: absolute; z-index: 500; background: var(--paper); border: 1.5px solid var(--ink); padding: 8px 12px; font-size: 12.5px; }
 .legend { left: 12px; bottom: 26px; display: grid; gap: 4px; }
 .legend div { display: flex; align-items: center; gap: 8px; }

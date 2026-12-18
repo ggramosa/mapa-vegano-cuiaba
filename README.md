@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://mapa-vegano-cuiaba.vercel.app"><strong>Ver o site no ar</strong></a>
+</p>
+
+<p align="center">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ecf8e?style=for-the-badge&logo=supabase&logoColor=white">
@@ -65,7 +69,7 @@ Navegador ──► Next.js na Vercel
 
 Algumas decisões:
 
-- **Mapa sem chave paga.** Leaflet com o mapa base da CARTO, que usa dados do OpenStreetMap. Não precisa de cartão de crédito nem de chave do Google.
+- **Mapa sem chave paga.** Leaflet com o mapa do OpenStreetMap, em tons de cinza para os marcadores aparecerem. Não precisa de cartão de crédito nem de chave do Google.
 - **Filtro no navegador.** São dezenas de lugares, então a lista inteira vem na página e os filtros respondem na hora, sem ir ao servidor. A mesma função de filtro (`src/lib/places.ts`) é usada pela API.
 - **Página estática, login no navegador.** A página inicial é gerada uma vez e servida pronta. Quem está logado é descoberto depois, por `/api/eu`, então a página continua rápida para todo mundo.
 - **Uma avaliação por pessoa por lugar.** Quem garante é o banco (`unique (place_id, user_id)`), e avaliar de novo edita a anterior (`on conflict do update`). A nota também tem `check` entre 1 e 5 no banco, além da validação na API.
@@ -102,7 +106,7 @@ Cada lugar guarda o link da fonte e a data da conferência, e os dois aparecem n
 | --- | --- |
 | Framework | Next.js 16 (App Router, Route Handlers) e React 19 |
 | Linguagem | TypeScript |
-| Mapa | Leaflet e React Leaflet, mapa base CARTO / OpenStreetMap |
+| Mapa | Leaflet e React Leaflet, mapa do OpenStreetMap |
 | Banco de dados | PostgreSQL no Supabase |
 | ORM e migrações | Drizzle ORM e Drizzle Kit |
 | Login | Supabase Auth com link mágico (`@supabase/ssr`) |
