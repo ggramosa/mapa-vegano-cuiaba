@@ -26,7 +26,7 @@ Então fiz um guia da cidade, em forma de mapa, só com lugares que conferi um p
 
 **Para quem visita**
 
-- Mapa de Cuiabá com um marcador por lugar, na cor do nível (verde-escuro para 100% vegano, verde-oliva para vegetariano, laranja para quem só tem opções).
+- Mapa de Cuiabá com um marcador numerado por lugar e o símbolo do nível (● 100% vegano, ◐ vegetariano, ○ só com opções), no mesmo número da lista.
 - Lista ao lado do mapa, sincronizada com ele: passar o mouse na lista destaca o marcador, clicar no marcador abre a ficha.
 - Busca por nome, bairro ou prato, sem diferenciar acentos ("acai" acha "açaí").
 - Filtros por nível, por tipo de lugar e por nota, e três ordens (mais veganos primeiro, melhor avaliados, nome).
