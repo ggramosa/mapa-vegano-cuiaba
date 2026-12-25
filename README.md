@@ -16,6 +16,15 @@
   <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white">
 </p>
 
+<p align="center">
+  <img src="docs/inicio.png" alt="Mapa de Cuiabá com os lugares numerados e a lista ao lado" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/lugar.png" alt="Ficha de um lugar, com endereço, contato e avaliações" width="66%">
+  <img src="docs/celular.png" alt="Lista de lugares no celular" width="20%">
+</p>
+
 ---
 
 ## Sobre o projeto
