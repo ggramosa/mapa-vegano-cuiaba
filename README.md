@@ -83,7 +83,7 @@ Algumas decisões:
 - **Uma avaliação por pessoa por lugar.** Quem garante é o banco (`unique (place_id, user_id)`), e avaliar de novo edita a anterior (`on conflict do update`). A nota também tem `check` entre 1 e 5 no banco, além da validação na API.
 - **Média calculada no SQL**, com `avg(...) filter (where hidden = false)`, para as avaliações escondidas não contarem.
 - **RLS sem políticas.** O app só fala com o banco pelo servidor. Ligar o Row Level Security fecha as tabelas para a API REST pública do Supabase.
-- **Consulta diária ao banco.** O plano gratuito do Supabase pausa projetos sem uso por cerca de uma semana. Um cron da Vercel (`vercel.json`) chama `/api/lugares` uma vez por dia para evitar a pausa.
+- **Consulta diária ao banco.** O plano gratuito do Supabase pausa projetos sem uso por cerca de uma semana. Um cron da Vercel (`vercel.json`) chama `/api/lugares` uma vez por dia para evitar a pausa. Se ele pausar mesmo assim, é só reativar em **Resume project**, no painel do Supabase.
 - **Redirecionamento seguro no login.** O link do e-mail só volta para caminhos do próprio site (`safeNext`), para ninguém usar o login para mandar a pessoa a outro site.
 
 ## API
