@@ -21,8 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/lugar.png" alt="Ficha de um lugar, com endereço, contato e avaliações" width="66%">
-  <img src="docs/celular.png" alt="Lista de lugares no celular" width="20%">
+  <img src="docs/celular.png" alt="Lista de lugares no celular" width="260">
 </p>
 
 ---
